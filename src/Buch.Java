@@ -1,4 +1,5 @@
 
+// buch mit id, titel, autor, seitenzahl
 public class Buch {
     private int id;
     private String titel;
