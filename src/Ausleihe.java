@@ -1,12 +1,11 @@
-import java.time.LocalDateTime;
 
 // welcher leser hat welches buch wann ausgeliehen
 public class Ausleihe {
     private Leser leser;
     private Buch buch;
-    private LocalDateTime zeitpunkt;
+    private String zeitpunkt;
 
-    public Ausleihe(Leser leser, Buch buch, LocalDateTime zeitpunkt) {
+    public Ausleihe(Leser leser, Buch buch, String zeitpunkt) {
         this.leser = leser;
         this.buch = buch;
         this.zeitpunkt = zeitpunkt;
@@ -18,7 +17,7 @@ public class Ausleihe {
     public Buch getBuch() {
         return buch;
     }
-    public LocalDateTime getZeitpunkt() {
-        return zeitpunkt; 
+    public String getZeitpunkt() {
+        return zeitpunkt;
     }
 }
