@@ -1,16 +1,16 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="XqMuf6x7PoHmDYbSau9S">
-    <mxGraphModel dx="2049" dy="1086" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1414" dy="749" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="kiAR-FvhHidvt0i0Vp6P-5" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=20;strokeColor=default;" value="DatenImporter" vertex="1">
           <mxGeometry height="130" width="320" x="28" y="304" as="geometry" />
         </mxCell>
-        <mxCell id="kiAR-FvhHidvt0i0Vp6P-6" parent="kiAR-FvhHidvt0i0Vp6P-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- List&amp;lt;String&amp;gt; ignorierte Zeilen" vertex="1">
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-6" parent="kiAR-FvhHidvt0i0Vp6P-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- List&amp;lt;String&amp;gt; ignorierteZeilen" vertex="1">
           <mxGeometry height="40" width="270" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="kiAR-FvhHidvt0i0Vp6P-7" parent="kiAR-FvhHidvt0i0Vp6P-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ getIgnorierteZeilen(): List&amp;lt;String&amp;gt;&lt;div&gt;+ ladeDaten(String dateipfad): Bibliothekl&lt;/div&gt;" vertex="1">
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-7" parent="kiAR-FvhHidvt0i0Vp6P-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ getIgnorierteZeilen(): List&amp;lt;String&amp;gt;&lt;div&gt;+ ladeDaten(String dateipfad): Bibliothek&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="270" y="60" as="geometry" />
         </mxCell>
         <mxCell id="kiAR-FvhHidvt0i0Vp6P-8" edge="1" parent="1" source="kiAR-FvhHidvt0i0Vp6P-5" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="kiAR-FvhHidvt0i0Vp6P-5" value="">
@@ -27,7 +27,7 @@
         <mxCell id="kiAR-FvhHidvt0i0Vp6P-18" parent="kiAR-FvhHidvt0i0Vp6P-17" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- leserMap: Map&amp;lt;Integer, Leser&amp;gt;&lt;div&gt;- buecherMap: Map&amp;lt;Integer, Buch&amp;gt;&lt;/div&gt;&lt;div&gt;- ausleihen: List&amp;lt;Ausleihe&amp;gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="380" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="kiAR-FvhHidvt0i0Vp6P-19" parent="kiAR-FvhHidvt0i0Vp6P-17" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ Bibliothek(leserMap Map&amp;lt;Integer, Leser&amp;gt; , buecherMap Map&amp;lt;Integer, Buch&amp;gt; , ausleihen List&amp;lt;Ausleihe&amp;gt;)&lt;div&gt;+ getLeserMap(): Map&amp;lt;Integer, Leser&amp;gt;&lt;/div&gt;&lt;div&gt;+ getBuecherMap(): Map&amp;lt;Integer, Buch&amp;gt;&lt;/div&gt;&lt;div&gt;+ getAusleihes(): List&amp;lt;Ausleihe&amp;gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;+ sucheBuecher(String begriff) : List&amp;lt;Buch&amp;gt;&lt;/div&gt;&lt;div&gt;+ sucheLeser(String begriff) : List&amp;lt;Leser&amp;gt;&lt;/div&gt;&lt;div&gt;+ lesestatistik(int leserId) : String&lt;/div&gt;&lt;div&gt;+ empfehlung(int leserId) : String&lt;/div&gt;&lt;div&gt;- sortiereUndFormatiere(Map&amp;lt;Buch,Integer&amp;gt; werte, int maxAnzahl) : String&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-19" parent="kiAR-FvhHidvt0i0Vp6P-17" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ Bibliothek(leserMap Map&amp;lt;Integer, Leser&amp;gt; , buecherMap Map&amp;lt;Integer, Buch&amp;gt; , ausleihen List&amp;lt;Ausleihe&amp;gt;)&lt;div&gt;+ getLeserMap(): Map&amp;lt;Integer, Leser&amp;gt;&lt;/div&gt;&lt;div&gt;+ getBuecherMap(): Map&amp;lt;Integer, Buch&amp;gt;&lt;/div&gt;&lt;div&gt;+ getAusleihen(): List&amp;lt;Ausleihe&amp;gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;+ sucheBuecher(String begriff) : List&amp;lt;Buch&amp;gt;&lt;/div&gt;&lt;div&gt;+ sucheLeser(String begriff) : List&amp;lt;Leser&amp;gt;&lt;/div&gt;&lt;div&gt;+ lesestatistik(int leserId) : String&lt;/div&gt;&lt;div&gt;+ empfehlung(int leserId) : String&lt;/div&gt;&lt;div&gt;- sortiereUndFormatiere(Map&amp;lt;Buch,Integer&amp;gt; werte, int maxAnzahl) : String&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="154" width="570" y="80" as="geometry" />
         </mxCell>
         <mxCell id="kiAR-FvhHidvt0i0Vp6P-20" edge="1" parent="kiAR-FvhHidvt0i0Vp6P-17" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="kiAR-FvhHidvt0i0Vp6P-19" value="">
@@ -41,7 +41,7 @@
             <mxRectangle height="30" width="80" x="414" y="290" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="kiAR-FvhHidvt0i0Vp6P-47" parent="kiAR-FvhHidvt0i0Vp6P-45" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ main(String[] args): void&lt;div&gt;- ladeBibliothek(DatenImporter importer): Bibliothek&lt;/div&gt;&lt;div&gt;- fuhereBefehlAus(String eingabe, Bibliothek bib) void&lt;/div&gt;&lt;div&gt;- starteInteraktivenModus(Bibliothek bib): void&lt;/div&gt;&lt;div&gt;- frageUndFuehreAus(Scanner scanner, Bibliothek bib, String name, String frage, String befehl): void&lt;/div&gt;&lt;div&gt;- zeigeBefehle(): void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-47" parent="kiAR-FvhHidvt0i0Vp6P-45" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ main(String[] args): void&lt;div&gt;- ladeBibliothek(DatenImporter importer): Bibliothek&lt;/div&gt;&lt;div&gt;- fuehreBefehlAus(String eingabe, Bibliothek bib) void&lt;/div&gt;&lt;div&gt;- starteInteraktivenModus(Bibliothek bib): void&lt;/div&gt;&lt;div&gt;- frageUndFuehreAus(Scanner scanner, Bibliothek bib, String name, String frage, String befehl): void&lt;/div&gt;&lt;div&gt;- zeigeBefehle(): void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="130" width="320" y="50" as="geometry" />
         </mxCell>
         <mxCell id="kiAR-FvhHidvt0i0Vp6P-48" edge="1" parent="kiAR-FvhHidvt0i0Vp6P-45" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
@@ -132,7 +132,7 @@
             <mxPoint x="320" y="90" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="kiAR-FvhHidvt0i0Vp6P-90" parent="kiAR-FvhHidvt0i0Vp6P-88" style="text;whiteSpace=wrap;" value="+ Leser(int id, String name)&#xa;+ getId() : int&#xa;+ getName() : String" vertex="1">
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-90" parent="kiAR-FvhHidvt0i0Vp6P-88" style="text;whiteSpace=wrap;" value="+ Leser(int id, String name)&#xa;+ getName() : String&#xa;+ getId() : int&#xa;" vertex="1">
           <mxGeometry height="70" width="200" y="90" as="geometry" />
         </mxCell>
         <mxCell id="kiAR-FvhHidvt0i0Vp6P-91" parent="kiAR-FvhHidvt0i0Vp6P-88" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;- int id&lt;/div&gt;&lt;div&gt;- String name&lt;/div&gt;" vertex="1">
@@ -174,7 +174,7 @@
         <mxCell id="kiAR-FvhHidvt0i0Vp6P-103" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;*&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="20" width="30" x="1001" y="500" as="geometry" />
         </mxCell>
-        <mxCell id="kiAR-FvhHidvt0i0Vp6P-104" edge="1" parent="1" source="kiAR-FvhHidvt0i0Vp6P-86" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.065;entryY=1.019;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=classicThin;startFill=1;endFill=0;strokeWidth=2;endSize=16;" value="">
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-104" edge="1" parent="1" source="kiAR-FvhHidvt0i0Vp6P-86" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.015;exitY=0.304;exitDx=0;exitDy=0;entryX=0.065;entryY=1.019;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=classicThin;startFill=1;endFill=0;strokeWidth=2;endSize=16;exitPerimeter=0;" value="">
           <mxGeometry height="50" relative="1" width="50" x="0.0021" as="geometry">
             <Array as="points">
               <mxPoint x="721" y="640" />
