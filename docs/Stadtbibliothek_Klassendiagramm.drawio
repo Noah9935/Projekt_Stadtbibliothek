@@ -1,0 +1,210 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Seite-1" id="XqMuf6x7PoHmDYbSau9S">
+    <mxGraphModel dx="2049" dy="1086" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-5" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=20;strokeColor=default;" value="DatenImporter" vertex="1">
+          <mxGeometry height="130" width="320" x="28" y="304" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-6" parent="kiAR-FvhHidvt0i0Vp6P-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- List&amp;lt;String&amp;gt; ignorierte Zeilen" vertex="1">
+          <mxGeometry height="40" width="270" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-7" parent="kiAR-FvhHidvt0i0Vp6P-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ getIgnorierteZeilen(): List&amp;lt;String&amp;gt;&lt;div&gt;+ ladeDaten(String dateipfad): Bibliothekl&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="270" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-8" edge="1" parent="1" source="kiAR-FvhHidvt0i0Vp6P-5" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="kiAR-FvhHidvt0i0Vp6P-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="156" y="245" as="sourcePoint" />
+            <mxPoint x="206" y="195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-17" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=20;strokeColor=default;" value="Bibliothek" vertex="1">
+          <mxGeometry height="234" width="570" x="501" y="60" as="geometry">
+            <mxRectangle height="30" width="80" x="414" y="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-18" parent="kiAR-FvhHidvt0i0Vp6P-17" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- leserMap: Map&amp;lt;Integer, Leser&amp;gt;&lt;div&gt;- buecherMap: Map&amp;lt;Integer, Buch&amp;gt;&lt;/div&gt;&lt;div&gt;- ausleihen: List&amp;lt;Ausleihe&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="380" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-19" parent="kiAR-FvhHidvt0i0Vp6P-17" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ Bibliothek(leserMap Map&amp;lt;Integer, Leser&amp;gt; , buecherMap Map&amp;lt;Integer, Buch&amp;gt; , ausleihen List&amp;lt;Ausleihe&amp;gt;)&lt;div&gt;+ getLeserMap(): Map&amp;lt;Integer, Leser&amp;gt;&lt;/div&gt;&lt;div&gt;+ getBuecherMap(): Map&amp;lt;Integer, Buch&amp;gt;&lt;/div&gt;&lt;div&gt;+ getAusleihes(): List&amp;lt;Ausleihe&amp;gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;+ sucheBuecher(String begriff) : List&amp;lt;Buch&amp;gt;&lt;/div&gt;&lt;div&gt;+ sucheLeser(String begriff) : List&amp;lt;Leser&amp;gt;&lt;/div&gt;&lt;div&gt;+ lesestatistik(int leserId) : String&lt;/div&gt;&lt;div&gt;+ empfehlung(int leserId) : String&lt;/div&gt;&lt;div&gt;- sortiereUndFormatiere(Map&amp;lt;Buch,Integer&amp;gt; werte, int maxAnzahl) : String&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="154" width="570" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-20" edge="1" parent="kiAR-FvhHidvt0i0Vp6P-17" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="kiAR-FvhHidvt0i0Vp6P-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="80" as="sourcePoint" />
+            <mxPoint x="320" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-45" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=20;strokeColor=default;" value="Main" vertex="1">
+          <mxGeometry height="170" width="320" x="28" y="64" as="geometry">
+            <mxRectangle height="30" width="80" x="414" y="290" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-47" parent="kiAR-FvhHidvt0i0Vp6P-45" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="+ main(String[] args): void&lt;div&gt;- ladeBibliothek(DatenImporter importer): Bibliothek&lt;/div&gt;&lt;div&gt;- fuhereBefehlAus(String eingabe, Bibliothek bib) void&lt;/div&gt;&lt;div&gt;- starteInteraktivenModus(Bibliothek bib): void&lt;/div&gt;&lt;div&gt;- frageUndFuehreAus(Scanner scanner, Bibliothek bib, String name, String frage, String befehl): void&lt;/div&gt;&lt;div&gt;- zeigeBefehle(): void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="320" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-48" edge="1" parent="kiAR-FvhHidvt0i0Vp6P-45" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="52" as="sourcePoint" />
+            <mxPoint x="320" y="52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-59" edge="1" parent="1" source="kiAR-FvhHidvt0i0Vp6P-47" style="endArrow=open;html=1;rounded=0;strokeWidth=2;startArrow=none;startFill=0;startSize=12;dashed=1;dashPattern=8 8;endFill=0;endSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kiAR-FvhHidvt0i0Vp6P-5" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.4097" as="geometry">
+            <Array as="points">
+              <mxPoint x="188" y="280" />
+            </Array>
+            <mxPoint x="-49" y="794" as="sourcePoint" />
+            <mxPoint x="-49" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-79" connectable="0" parent="kiAR-FvhHidvt0i0Vp6P-59" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="Verwendet" vertex="1">
+          <mxGeometry relative="1" x="-0.3046" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-63" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=20;strokeColor=default;" value="Ausleihe" vertex="1">
+          <mxGeometry height="190" width="200" x="661" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-65" edge="1" parent="kiAR-FvhHidvt0i0Vp6P-63" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="kiAR-FvhHidvt0i0Vp6P-64" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="90" as="sourcePoint" />
+            <mxPoint x="320" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-82" parent="kiAR-FvhHidvt0i0Vp6P-63" style="text;whiteSpace=wrap;" value="+ Ausleihe(Leser, Buch, String)&#xa;+ getLeser() : Leser&#xa;+ getBuch() : Buch&#xa;+ getZeitpunkt() : String" vertex="1">
+          <mxGeometry height="70" width="200" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-64" parent="kiAR-FvhHidvt0i0Vp6P-63" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;- Leser leser&lt;/div&gt;&lt;div&gt;- Buch buch&lt;/div&gt;&lt;div&gt;- String zeitpunkt&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-75" edge="1" parent="1" style="endArrow=open;html=1;rounded=0;strokeWidth=2;startArrow=none;startFill=0;startSize=12;dashed=1;dashPattern=8 8;endFill=0;endSize=12;entryX=0;entryY=0.133;entryDx=0;entryDy=0;entryPerimeter=0;" target="kiAR-FvhHidvt0i0Vp6P-19" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.821" as="geometry">
+            <Array as="points">
+              <mxPoint x="421" y="160" />
+            </Array>
+            <mxPoint x="351" y="160" as="sourcePoint" />
+            <mxPoint x="371" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-77" connectable="0" parent="kiAR-FvhHidvt0i0Vp6P-75" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="Verwendet" vertex="1">
+          <mxGeometry relative="1" x="-0.2285" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-76" edge="1" parent="1" style="endArrow=open;html=1;rounded=0;strokeWidth=2;startArrow=none;startFill=0;startSize=12;dashed=1;dashPattern=8 8;endFill=0;endSize=12;entryX=-0.008;entryY=0.666;entryDx=0;entryDy=0;entryPerimeter=0;" target="kiAR-FvhHidvt0i0Vp6P-19" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.821" as="geometry">
+            <Array as="points">
+              <mxPoint x="418" y="344" />
+              <mxPoint x="418" y="240" />
+            </Array>
+            <mxPoint x="348" y="344" as="sourcePoint" />
+            <mxPoint x="498" y="344" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-78" connectable="0" parent="kiAR-FvhHidvt0i0Vp6P-76" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="Erstellt" vertex="1">
+          <mxGeometry relative="1" x="-0.0024" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-84" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=20;strokeColor=default;" value="Buch" vertex="1">
+          <mxGeometry height="190" width="200" x="388" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-85" edge="1" parent="kiAR-FvhHidvt0i0Vp6P-84" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="kiAR-FvhHidvt0i0Vp6P-87" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="90" as="sourcePoint" />
+            <mxPoint x="320" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-86" parent="kiAR-FvhHidvt0i0Vp6P-84" style="text;whiteSpace=wrap;" value="+ Buch(int, String, String, int)&#xa;+ getTitel() : String&#xa;+ getSeitenzahl() : int&#xa;+ getAutor() : String&#xa;+ getId() : int&#xa;&#xa;" vertex="1">
+          <mxGeometry height="100" width="200" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-87" parent="kiAR-FvhHidvt0i0Vp6P-84" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;- int id&lt;/div&gt;&lt;div&gt;- String titel&lt;/div&gt;&lt;div&gt;- String Autor&lt;/div&gt;&lt;div&gt;- int seitenzahl&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-88" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=20;strokeColor=default;" value="Leser" vertex="1">
+          <mxGeometry height="190" width="200" x="941" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-89" edge="1" parent="kiAR-FvhHidvt0i0Vp6P-88" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="kiAR-FvhHidvt0i0Vp6P-91" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="90" as="sourcePoint" />
+            <mxPoint x="320" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-90" parent="kiAR-FvhHidvt0i0Vp6P-88" style="text;whiteSpace=wrap;" value="+ Leser(int id, String name)&#xa;+ getId() : int&#xa;+ getName() : String" vertex="1">
+          <mxGeometry height="70" width="200" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-91" parent="kiAR-FvhHidvt0i0Vp6P-88" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;- int id&lt;/div&gt;&lt;div&gt;- String name&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-93" edge="1" parent="1" source="kiAR-FvhHidvt0i0Vp6P-84" style="endArrow=diamondThin;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.065;entryY=1.019;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=none;startFill=0;endFill=0;strokeWidth=2;endSize=16;" target="kiAR-FvhHidvt0i0Vp6P-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="831" y="580" as="sourcePoint" />
+            <mxPoint x="881" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-95" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;*&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="511" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-96" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;1&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="511" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-97" edge="1" parent="1" style="endArrow=diamondThin;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.46;entryY=0.987;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=none;startFill=0;endFill=0;strokeWidth=2;endSize=16;" target="kiAR-FvhHidvt0i0Vp6P-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="763.2" y="390" as="sourcePoint" />
+            <mxPoint x="611" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-98" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;1&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="721" y="304" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-100" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;*&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="731" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-101" edge="1" parent="1" style="endArrow=diamondThin;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.065;entryY=1.019;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=none;startFill=0;endFill=0;strokeWidth=2;endSize=16;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="991" y="517" as="sourcePoint" />
+            <mxPoint x="991" y="294" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-102" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;1&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="1001" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-103" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;*&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="1001" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-104" edge="1" parent="1" source="kiAR-FvhHidvt0i0Vp6P-86" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.065;entryY=1.019;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=classicThin;startFill=1;endFill=0;strokeWidth=2;endSize=16;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0021" as="geometry">
+            <Array as="points">
+              <mxPoint x="721" y="640" />
+            </Array>
+            <mxPoint x="721" y="807" as="sourcePoint" />
+            <mxPoint x="721" y="584" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-105" edge="1" parent="1" source="kiAR-FvhHidvt0i0Vp6P-90" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.065;entryY=1.019;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=classic;startFill=1;endFill=0;strokeWidth=2;endSize=16;exitX=-0.004;exitY=0.437;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0164" as="geometry">
+            <Array as="points">
+              <mxPoint x="801" y="640" />
+            </Array>
+            <mxPoint x="929" y="630" as="sourcePoint" />
+            <mxPoint x="802" y="584" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-106" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;*&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="691" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-107" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;*&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="802" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-108" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;1&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="588" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="kiAR-FvhHidvt0i0Vp6P-109" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;1&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="30" x="901" y="610" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
