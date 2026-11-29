@@ -17,8 +17,14 @@ Format der Datei:
 
 
 public class DatenImporter {
+    private List<String> ignorierteZeilen = new ArrayList<>();
+
+    public List<String> getIgnorierteZeilen() {
+        return ignorierteZeilen;
+    }
 
     public Bibliothek ladeDaten(String dateipfad) throws IOException {
+        ignorierteZeilen = new ArrayList<>();
         Map<Integer, Leser> leserMap = new HashMap<>();
         Map<Integer, Buch> buecherMap = new HashMap<>();
         List<Ausleihe> ausleihen = new ArrayList<>();
@@ -49,18 +55,20 @@ public class DatenImporter {
                 try {
                     if (abschnitt.equals("== Leser ==")) {
                         if (teile.length != 2 || teile[1].trim().isEmpty()) {
-                            System.err.println("Defekter Leser ignoriert: " + zeile);
+                            ignorierteZeilen.add("Defekter Leser: " + zeile);
                             continue;
                         }
                         int id = Integer.parseInt(teile[0].trim());
                         String name = teile[1].trim();
                         if (!leserMap.containsKey(id)) {
                             leserMap.put(id, new Leser(id, name));
+                        } else {
+                            ignorierteZeilen.add("Doppelte Leser-ID: " + zeile);
                         }
 
                     } else if (abschnitt.equals("== Buecher ==")) {
                         if (teile.length != 4 || teile[1].trim().isEmpty() || teile[2].trim().isEmpty()) {
-                            System.err.println("Defektes Buch ignoriert: " + zeile);
+                            ignorierteZeilen.add("Defektes Buch: " + zeile);
                             continue;
                         }
                         int id = Integer.parseInt(teile[0].trim());
@@ -69,11 +77,13 @@ public class DatenImporter {
                         int seiten = Integer.parseInt(teile[3].trim());
                         if (!buecherMap.containsKey(id)) {
                             buecherMap.put(id, new Buch(id, titel, autor, seiten));
+                        } else {
+                            ignorierteZeilen.add("Doppelte Buch-ID: " + zeile);
                         }
 
                     } else if (abschnitt.equals("== Ausleihen ==")) {
                         if (teile.length != 3 || teile[2].trim().isEmpty()) {
-                            System.err.println("Defekte Ausleihe ignoriert: " + zeile);
+                            ignorierteZeilen.add("Defekte Ausleihe: " + zeile);
                             continue;
                         }
                         int leserId = Integer.parseInt(teile[0].trim());
@@ -86,11 +96,11 @@ public class DatenImporter {
                         if (leser != null && buch != null) {
                             ausleihen.add(new Ausleihe(leser, buch, zeitpunkt));
                         } else {
-                            System.err.println("Ausleihe mit unbekannter ID ignoriert: " + zeile);
+                            ignorierteZeilen.add("Ausleihe mit unbekanntem Leser/Buch: " + zeile);
                         }
                     }
                 } catch (NumberFormatException e) {
-                    System.err.println("Defekte Zeile ignoriert: " + zeile);
+                    ignorierteZeilen.add("Keine gueltige Zahl: " + zeile);
                 }
             }
         }
